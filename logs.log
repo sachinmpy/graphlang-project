@@ -1,0 +1,50 @@
+Added Node function_extraction
+Added Node evaluate_function_complexities
+Added Node evaluate_score
+Added Node detect_issue
+Added Node suggest_improvement
+Added Node apply_suggested_improvement
+Added Edge ('START', 'function_extraction')
+Adding Condtional Edge...
+Added Edge ('function_extraction', 'evaluate_function_complexities')
+Added Edge ('function_extraction', 'END')
+Added Edge ('evaluate_function_complexities', 'evaluate_score')
+Adding Condtional Edge...
+Added Edge ('evaluate_score', 'detect_issue')
+Added Edge ('evaluate_score', 'END')
+Added Edge ('detect_issue', 'suggest_improvement')
+Added Edge ('suggest_improvement', 'apply_suggested_improvement')
+Added Edge ('apply_suggested_improvement', 'evaluate_function_complexities')
+Invoking Workflow...
+Parsing file provided at path
+Executed Node: function_extraction
+Function Evaluation Completed
+Executed Node: evaluate_function_complexities
+Score Evaluation started
+Executed Node: evaluate_score
+Workflow finished, appending results
+Added Node function_extraction
+Added Node evaluate_function_complexities
+Added Node evaluate_score
+Added Node detect_issue
+Added Node suggest_improvement
+Added Node apply_suggested_improvement
+Added Edge ('START', 'function_extraction')
+Adding Condtional Edge...
+Added Edge ('function_extraction', 'evaluate_function_complexities')
+Added Edge ('function_extraction', 'END')
+Added Edge ('evaluate_function_complexities', 'evaluate_score')
+Adding Condtional Edge...
+Added Edge ('evaluate_score', 'detect_issue')
+Added Edge ('evaluate_score', 'END')
+Added Edge ('detect_issue', 'suggest_improvement')
+Added Edge ('suggest_improvement', 'apply_suggested_improvement')
+Added Edge ('apply_suggested_improvement', 'evaluate_function_complexities')
+Invoking Workflow...
+Parsing file provided at path
+Executed Node: function_extraction
+Function Evaluation Completed
+Executed Node: evaluate_function_complexities
+Score Evaluation started
+Executed Node: evaluate_score
+Workflow finished, appending results
